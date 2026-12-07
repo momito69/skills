@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "momito",
+  "owner": {
+    "name": "momito69",
+    "url": "https://github.com/momito69"
+  },
+  "description": "The plugins momito69 works with: their own skills, and the third-party plugins they use.",
+  "plugins": [
+    {
+      "name": "momito",
+      "source": "./plugins/momito",
+      "description": "Requirements in specs/, and code review with feedback rewritten by humanizer.",
+      "license": "MIT"
+    },
+    {
+      "name": "mattpocock-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mattpocock/skills.git"
+      },
+      "description": "Matt Pocock's engineering skills: grilling, TDD, code review, domain modeling.",
+      "homepage": "https://github.com/mattpocock/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/blader/humanizer.git"
+      },
+      "description": "Rewrites AI-sounding text without changing what it says.",
+      "homepage": "https://github.com/blader/humanizer",
+      "license": "MIT"
+    }
+  ]
+}

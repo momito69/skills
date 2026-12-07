@@ -1,0 +1,12 @@
+{
+  "name": "momito",
+  "version": "0.1.0",
+  "description": "Requirements in specs/, and code review with feedback rewritten by humanizer.",
+  "author": {
+    "name": "momito69",
+    "url": "https://github.com/momito69"
+  },
+  "homepage": "https://github.com/momito69/skills",
+  "repository": "https://github.com/momito69/skills",
+  "license": "MIT"
+}
