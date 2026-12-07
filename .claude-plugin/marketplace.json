@@ -10,7 +10,7 @@
     {
       "name": "momito",
       "source": "./plugins/momito",
-      "description": "Requirements in specs/, and code review with feedback rewritten by humanizer.",
+      "description": "One entry point, /momito:dev, from a need to a merged change on GitHub or GitLab, with OpenSpec and mattpocock-skills.",
       "license": "MIT"
     },
     {
