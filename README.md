@@ -9,6 +9,7 @@ ticket, and it runs the right tool for the current stage, on GitHub or GitLab.
 | User story with no tickets | `/to-tickets` |
 | User story with tickets | lists the open tickets and their blockers, then goes on with the one chosen |
 | Unclear ticket | grilling, then domain modeling (glossary and ADR) |
+| Documentation ticket (no behaviour changes) | the change written directly, without OpenSpec, then the review and the pull request body |
 | Ticket with no change | OpenSpec propose, rules approved before any code |
 | Change with tasks left | TDD |
 | Tasks done | code review rewritten by humanizer, then the pull request body |

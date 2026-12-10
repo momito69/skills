@@ -37,11 +37,16 @@ Take the first stage that applies:
 | An issue labeled `user-story` with no tickets | B. Tickets |
 | An issue labeled `user-story` with tickets | List the open tickets with their blockers, ask which one to start, then go on with it |
 | A ticket whose expected behaviour is unclear | C. Grill |
+| A documentation ticket with no pull request | I. Documentation |
+| A documentation ticket with an open pull request | Say the pull request waits to be merged |
 | A ticket with no OpenSpec change | D. Change |
 | A change with tasks left | E. Code |
 | All tasks done, no open pull request | F. Review, then G. Pull request |
 | A merged pull request, change not archived | H. Archive |
-| A merged pull request, change archived | Say the ticket is done |
+| A merged pull request, change archived, or a documentation ticket's merged pull request | Say the ticket is done |
+
+A documentation ticket changes no behaviour of the product: only documentation, the
+glossary or ADRs. It needs no OpenSpec change, since no rule moves.
 
 To read the OpenSpec state, run `openspec list --json` and
 `openspec status --change <name> --json`. A change belongs to the ticket when its name
@@ -61,6 +66,7 @@ type, then stop.
    same understanding.
 2. Run `mattpocock-skills:domain-modeling` on what the grilling settled: it adds the new
    or sharpened terms to `GLOSSARY.md` and records the hard-to-reverse decisions as ADRs.
+   When the need changes no behaviour, go on with I instead.
 3. Draft the story:
 
    ```md
@@ -133,3 +139,15 @@ links the OpenSpec change. Show the title and body; the user opens the pull requ
    change made has an ADR, and no ADR contradicts the merged code. When one is missing
    or contradicted, run `mattpocock-skills:domain-modeling` to record or supersede it.
 4. Show the diff; the user commits it.
+
+### I. Documentation
+
+1. With no issue yet, draft one titled `docs: <what changes>`, with a `## Done when`
+   list, in the language and with the terms of the project's other issues. Show it.
+   ⏸ Wait for approval, then create it without the `user-story` label.
+2. Create the branch `<n>-<slug>` from the default branch if the current branch is not
+   the ticket's, after saying so.
+3. Write what is left of the change: stage A may have written the glossary and the ADRs
+   already. For them, run `mattpocock-skills:domain-modeling`; check each fact you write
+   against the code.
+4. Continue with F, the ticket alone as the spec, then G without an OpenSpec change.
