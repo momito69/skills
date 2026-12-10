@@ -5,13 +5,15 @@ ticket, and it runs the right tool for the current stage, on GitHub or GitLab.
 
 | Stage | Tool |
 |---|---|
-| Need with no issue | grilling, then a user story, published after approval |
+| Need with no issue | grilling, domain modeling (glossary and ADR), then a user story, published after approval |
 | User story with no tickets | `/to-tickets` |
-| Unclear ticket | grilling |
+| User story with tickets | lists the open tickets and their blockers, then goes on with the one chosen |
+| Unclear ticket | grilling, then domain modeling |
 | Ticket with no change | OpenSpec propose, rules approved before any code |
 | Change with tasks left | TDD |
 | Tasks done | code review rewritten by humanizer, then the pull request body |
-| Merged pull request | OpenSpec archive |
+| Merged pull request | OpenSpec archive, then a check of the glossary against what was delivered |
+| Merged and archived | says the ticket is done |
 
 `/momito:dev` never commits, pushes, merges or comments.
 

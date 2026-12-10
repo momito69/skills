@@ -124,5 +124,9 @@ links the OpenSpec change. Show the title and body; the user opens the pull requ
 
 ### H. Archive
 
-Run the OpenSpec archive skill (`/openspec-archive-change`) on the change: it merges the
-change's rules into `openspec/specs/`. Show the diff; the user commits it.
+1. Run the OpenSpec archive skill (`/openspec-archive-change`) on the change: it merges
+   the change's rules into `openspec/specs/`.
+2. Check `GLOSSARY.md` against what was delivered: every business term of the archived
+   rules and of the merged code is defined there, with the meaning it has now. When one
+   is missing or outdated, run `mattpocock-skills:domain-modeling` to fix it.
+3. Show the diff; the user commits it.
