@@ -1,6 +1,6 @@
 ---
 name: dev
-description: One entry point for the whole delivery flow, on GitHub or GitLab. From a need, a user story or a ticket, finds the current stage and runs the right tool - grilling, user story, tickets, OpenSpec change, TDD, review rewritten by humanizer, pull request body, archive. Use when the user starts or continues work on a need, a user story, an issue or a branch, or says "momito".
+description: One entry point for the whole delivery flow, on GitHub or GitLab. From a need, a user story or a ticket, finds the current stage and runs the right tool - grilling, domain model (glossary and ADR), user story, tickets, OpenSpec change, TDD, review rewritten by humanizer, pull request body, archive. Use when the user starts or continues work on a need, a user story, an issue or a branch, or says "momito".
 ---
 
 # Momito dev
@@ -59,7 +59,9 @@ type, then stop.
 
 1. Run `mattpocock-skills:grilling` on the need until the user confirms you share the
    same understanding.
-2. Draft the story:
+2. Run `mattpocock-skills:domain-modeling` on what the grilling settled: it adds the new
+   or sharpened terms to `GLOSSARY.md` and records the hard-to-reverse decisions as ADRs.
+3. Draft the story:
 
    ```md
    As a <role>, I want <capability>, so that <benefit>.
@@ -71,9 +73,10 @@ type, then stop.
    - ...
    ```
 
-   Write it in the language of the project's other issues. Name no class, table or
-   library: the story describes the need, not the solution.
-3. Show the title and the body. ⏸ Wait for approval, then create the issue with the
+   Write it in the language of the project's other issues, with the terms of
+   `GLOSSARY.md`. Name no class, table or library: the story describes the need, not
+   the solution.
+4. Show the title and the body. ⏸ Wait for approval, then create the issue with the
    `user-story` label, as PLATFORMS.md says. Give its link and continue with B.
 
 ### B. Tickets
@@ -84,8 +87,10 @@ must say `Part of <story reference>` in its body. Stop there.
 
 ### C. Grill
 
-Run `mattpocock-skills:grilling` on the ticket. When the user confirms the shared
-understanding, continue with D.
+1. Run `mattpocock-skills:grilling` on the ticket until the user confirms the shared
+   understanding.
+2. Run `mattpocock-skills:domain-modeling` on what the grilling settled, as in A, then
+   continue with D.
 
 ### D. Change
 
