@@ -129,4 +129,7 @@ links the OpenSpec change. Show the title and body; the user opens the pull requ
 2. Check `GLOSSARY.md` against what was delivered: every business term of the archived
    rules and of the merged code is defined there, with the meaning it has now. When one
    is missing or outdated, run `mattpocock-skills:domain-modeling` to fix it.
-3. Show the diff; the user commits it.
+3. Check `docs/adr/` against what was delivered: every hard-to-reverse decision the
+   change made has an ADR, and no ADR contradicts the merged code. When one is missing
+   or contradicted, run `mattpocock-skills:domain-modeling` to record or supersede it.
+4. Show the diff; the user commits it.

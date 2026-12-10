@@ -12,7 +12,7 @@ ticket, and it runs the right tool for the current stage, on GitHub or GitLab.
 | Ticket with no change | OpenSpec propose, rules approved before any code |
 | Change with tasks left | TDD |
 | Tasks done | code review rewritten by humanizer, then the pull request body |
-| Merged pull request | OpenSpec archive, then a check of the glossary against what was delivered |
+| Merged pull request | OpenSpec archive, then a check of the glossary and the ADRs against what was delivered |
 | Merged and archived | says the ticket is done |
 
 `/momito:dev` never commits, pushes, merges or comments.
